@@ -1,0 +1,94 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+/* =========================== common css part start ========================== */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+ul,ol{
+    list-style: none;
+}
+.container{
+    width: 1320px;
+    margin: 0 auto;
+}
+
+/* =========================== common css part end ========================== */
+
+/* ================= login part start ================== */
+
+body{
+    background: #1A3D64;
+}
+.main_row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.btn{
+    background: #086FA4;
+    width: 200px;
+    height: 80px;
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 30px;
+    font-family: "Nunito", sans-serif;
+    text-align: center;
+    line-height: 80px;
+    border-radius: 30px;
+
+}
+h1{
+    font-size: 34px;
+    font-weight: 700;
+    color: #11175D;
+    font-family: "Nunito", sans-serif;
+    padding-top: 20px;
+    padding-bottom: 11px;
+
+
+}
+p{
+    font-size: 20px;
+    font-weight: 400;
+    color: #11175D;
+    font-family: "Nunito", sans-serif;
+
+
+}
+input{
+    padding:26px 80px 26px 70px ;
+    border-radius: 9px;
+    border:1px solid #11175D;
+}
+.sing_btn{
+    width: 497px;
+    height: 67px;
+    background: #086FA4;
+    border-radius: 86px;
+    text-align: center;
+    line-height: 67px;
+
+    margin: 50px 0;
+}
+.sing_btn a{
+        font-weight: 600;
+    color: #FFFFFF;
+    font-size: 20px;
+}
+/* .email_part{
+     padding: 26px 81px 26px;
+    border: 1px solid #11175D;
+    border-radius: 8px;
+} */
+/* ================= login part end ================== */
+
